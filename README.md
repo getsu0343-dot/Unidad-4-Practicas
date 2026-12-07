@@ -13,5 +13,5 @@
 
 ## Contenido del repositorio
 - [Práctica 1: Colores y posicionamiento de cursor](./practica1_colores_cursor.asm)
-- [Práctica 2: Suma híbrida (C + MASM)](./practica2_main.c)[cite: 2] — [Procedimiento MASM](./practica2_sumar.asm)[cite: 3]
+- [Práctica 2: Suma híbrida (C + MASM)](./practica2_main.c) — [Procedimiento MASM](./practica2_sumar.asm)
 - [Práctica 3: Detección de unidades de almacenamiento](./practica3_deteccion_unidades.asm)
