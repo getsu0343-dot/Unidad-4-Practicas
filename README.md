@@ -1,7 +1,7 @@
 # Unidad-4-Practicas
 # Índice de Prácticas — Lenguajes de Interfaz
 
-**Alumno:** Alexis Serrano Salomon[cite: 1, 2, 3, 4]
+**Alumno:** Alexis Serrano Salomon
 
 | Práctica | Tema | Archivos | Descripción breve |
 
