@@ -5,9 +5,9 @@
 
 | Práctica | Tema | Archivos | Descripción breve |
 
-| **Práctica 1** | Colores y posicionamiento de cursor[cite: 1] | [`practica1_colores_cursor.asm`](./practica1_colores_cursor.asm)[cite: 1] | Escribe `"ABCD"` en `(15,12)`, posiciona el cursor con `Gotoxy` en `(16,12)` y sobrescribe `"XY"` con otro color (`SetTextColor`) para mostrar `"AXYD"`|
+| **Práctica 1** | Colores y posicionamiento de cursor[cite: 1] | [`practica1_colores_cursor.asm`](./practica1_colores_cursor.asm) | Escribe `"ABCD"` en `(15,12)`, posiciona el cursor con `Gotoxy` en `(16,12)` y sobrescribe `"XY"` con otro color (`SetTextColor`) para mostrar `"AXYD"`|
 
-| **Práctica 2** | Suma híbrida (C + MASM)[cite: 2, 3] | [`practica2_main.c`](./practica2_main.c)[cite: 2]<br>[`practica2_sumar.asm`](./practica2_sumar.asm)[cite: 3] | Programa en C que invoca el procedimiento `Sumar` en MASM bajo la convención `stdcall`, recibe dos enteros por pila y devuelve la suma en `EAX` |
+| **Práctica 2** | Suma híbrida (C + MASM) | [`practica2_main.c`](./practica2_main.c)<br>[`practica2_sumar.asm`](./practica2_sumar.asm) | Programa en C que invoca el procedimiento `Sumar` en MASM bajo la convención `stdcall`, recibe dos enteros por pila y devuelve la suma en `EAX` |
 
 | **Práctica 3** | Detección de unidades de almacenamiento[cite: 4] | [`practica3_deteccion_unidades.asm`](./practica3_deteccion_unidades.asm)| Consulta las unidades lógicas (`A:`–`Z`) mediante `GetLogicalDrives`, actualiza la vista al pulsar una tecla (detección de USB) y finaliza con `ESC`|
 
